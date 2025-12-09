@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Color Picker</title>
+    </head>
+<body>
+    <h2>Choose a Color</h2>
+</body>
+<table border="1">
+    <tr>
+        <td onclick="pickColor('red')" style="background:red; width:50px; height:50px;"></td>
+        <td onclick="pickColor('blue')" style="background:blue; width:50px; height:50px; "></td>
+        <td onclick="pickColor('green')" style="background:green; width:50px; height:50px; "></td>
+        <td onclick="pickColor('yellow')" style="background:yellow; width:50px; height:50px; "></td>
+        <td onclick="pickColor('purple')" style="background:purple; width:50px; height:50px;"></td>
+        <td onclick="pickColor('orange')" style="background:orange; width:50px; height:50px;"></td>
+    </tr>
+</table>
+<h3 id="text"></h3>
+<h3>History:</h3>
+<div id="history"></div>
+<script>
+    let historyList = [];
+    function pickColor(color){
+        document.getElementById("text").innerHTML = "Hello World";
+        document.getElementById("text").style.color = color;
+        historyList.push(color);
+        let h ="";
+        for (let c of historyList){h+=c+"<br>"};
+    document.getElementById("history").innerHTML = h;
+    }
+</script>
+</html>
